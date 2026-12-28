@@ -1,0 +1,51 @@
+# Angular
+node_modules/
+.angular/
+dist/
+coverage/
+
+# .NET
+bin/
+obj/
+.vs/
+TestResults/
+*.user
+*.suo
+
+# Database and local data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+data/
+App_Data/
+
+# Secrets
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Local.json
+appsettings.Development.json
+*.pfx
+*.pem
+*.key
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+
+# Archives
+*.zip
+*.rar

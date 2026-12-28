@@ -1,0 +1,14 @@
+{
+  "roomId": "80bc09cc-7ffd-4d05-9311-45675738f3aa",
+  "connections": 200,
+  "plannedMessages": 1200,
+  "sendErrors": 0,
+  "expectedDeliveries": 240000,
+  "received": 240000,
+  "deliveryPercent": 100,
+  "duplicates": 0,
+  "missing": 0,
+  "p95ms": 26.45789999999988,
+  "disconnected": 0,
+  "passed": true
+}
